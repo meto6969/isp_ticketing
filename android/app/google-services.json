@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "87616211516",
+    "project_id": "isp-ticketing",
+    "storage_bucket": "isp-ticketing.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:87616211516:android:c0ed7726a7955ec49f5139",
+        "android_client_info": {
+          "package_name": "com.example.isp_ticketing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTn0lMyuvA604ds2PzkIepW5qftanTbnY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

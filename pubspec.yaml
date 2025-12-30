@@ -1,0 +1,70 @@
+name: isp_ticketing
+description: A new Flutter project for ISP technicians.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # الأيقونات
+  cupertino_icons: ^1.0.8
+
+  # مكتبات فايربيس
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_storage: ^12.3.0
+  firebase_messaging: ^15.1.3
+
+  # أدوات مساعدة
+  url_launcher: ^6.3.0
+  image_picker: ^1.1.2
+  flutter_local_notifications: ^17.2.2
+  permission_handler: ^11.3.1
+  shared_preferences: ^2.2.2
+  timezone: ^0.9.4
+  http: ^1.2.2
+
+  # الموقع الجغرافي
+  geolocator: ^14.0.2
+
+  # اللغة والوقت
+  intl: ^0.20.0
+  flutter_localizations:
+    sdk: flutter
+
+  # 👇👇 المكتبات الناقصة (تمت إضافتها هنا) 👇👇
+  excel: ^4.0.2
+  share_plus: ^12.0.1    # نسخة 12 متوافقة مع geolocator الجديد
+  universal_html: ^2.2.4
+  cross_file: ^0.3.4     # ضروري جداً لتعريف XFile
+  pdf: ^3.11.3
+  printing: ^5.14.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.png"
+
+flutter:
+  uses-material-design: true
+
+  # تعريف الصور
+  assets:
+    - assets/logo.jpg
+
+  # ✅✅ تعريف الخطوط بشكل صحيح
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf

@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "isp-ticketing"
+  },
+  "targets": {
+    "isp-ticketing": {
+      "hosting": {
+        "app": [
+          "flynet-iq"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
